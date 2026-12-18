@@ -8,7 +8,7 @@ targets:
     type: application
     platform: iOS
     sources:
-      - Sources
+      - path: Sources
     info:
       properties:
         NSLocalNetworkUsageDescription: "HAIDER FLIPPER searches for devices on your local Wi-Fi network."
