@@ -8,7 +8,10 @@ targets:
     type: application
     platform: iOS
     sources:
-      - path: Sources
+      - Sources/HAIDERFLIPPERApp.swift
+      - Sources/ContentView.swift
+      - Sources/BonjourDiscovery.swift
+      - Sources/WiFiRemoteView.swift
     info:
       properties:
         NSLocalNetworkUsageDescription: "HAIDER FLIPPER searches for devices on your local Wi-Fi network."
