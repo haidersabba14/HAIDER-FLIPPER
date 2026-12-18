@@ -1,0 +1,31 @@
+name: HAIDER-FLIPPER
+options:
+  bundleIdPrefix: com.haider
+  deploymentTarget:
+    iOS: "16.0"
+targets:
+  HAIDER-FLIPPER:
+    type: application
+    platform: iOS
+    sources:
+      - Sources
+    info:
+      properties:
+        NSLocalNetworkUsageDescription: "HAIDER FLIPPER searches for devices on your local Wi-Fi network."
+        NSBonjourServices:
+          - _http._tcp
+          - _https._tcp
+          - _googlecast._tcp
+          - _airplay._tcp
+          - _raop._tcp
+          - _androidtvremote2._tcp
+        NSAppTransportSecurity:
+          NSAllowsLocalNetworking: true
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.haider.flipper
+        PRODUCT_NAME: HAIDER FLIPPER
+        INFOPLIST_KEY_CFBundleDisplayName: HAIDER FLIPPER
+        SWIFT_VERSION: "5.9"
+        TARGETED_DEVICE_FAMILY: "1"
+        GENERATE_INFOPLIST_FILE: YES
